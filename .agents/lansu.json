@@ -1,0 +1,10 @@
+{
+  ".agents/skills/lansu-desenvolvimento/SKILL.md": "0b90157cb193974bc19ab0dd86fd4130fdd4e5fda9c498e0f2ffd1b12df2fc9a",
+  ".agents/skills/lansu-revisao/SKILL.md": "7abd0547901291c4fde43dd1b8aa2ebfc8220c679bfedcd4ad30cb0638e64e04",
+  ".agents/skills/lansu-testes/SKILL.md": "0169b33d995d511fdf69e3148389d10b4f0ab269db69898b398f0998911e070a",
+  ".agents/skills/lansu-tickets/SKILL.md": "214853e851671040a9ba8c65085624930ee628b1c8311e42e823d1a6338616eb",
+  ".codex/agents/lansu_dev.toml": "8b08a82d3bfe7af56e8d3594b49de5b86fe253e01eb6b8a0592a699bff6e9b5a",
+  ".codex/agents/lansu_qa.toml": "27b2fdf5607f2780be364d440e7392f0d1593a05ce0f03deeb755f880d9fed7f",
+  ".codex/agents/lansu_revisor.toml": "5ffebfad19f3513ca7113f4abb2f84c71cefd939caf5d873e6b3b65f99ec259f",
+  ".codex/agents/lansu_tickets.toml": "072454b586db54db5d44321994b6c027a2a476cd315d874031520b8450fb201e"
+}
